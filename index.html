@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brooklyn Pizza - Menú Digital</title>
+<style>
+@font-face { font-family: 'Poppins'; src: local('Poppins'); }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { 
+  background: #0a0a09; 
+  color: #f4f1ea;
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.4;
+  -webkit-text-size-adjust: 100%;
+}
+
+.menu-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px 16px 40px 16px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #d81f2a;
+  padding-bottom: 16px;
+}
+
+.logo-header {
+  width: 140px;
+  margin: 0 auto 12px auto;
+}
+
+.logo-header img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.contact-info {
+  font-size: 13px;
+  color: #948d82;
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+.contact-info strong {
+  color: #d81f2a;
+  font-weight: 600;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #d81f2a;
+  margin: 28px 0 12px 0;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #2b2a27;
+  letter-spacing: 0.5px;
+}
+
+.subsection-title {
+  font-size: 14px;
+  font-weight: bold;
+  color: #f4f1ea;
+  margin: 16px 0 8px 0;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 10px 0;
+  font-size: 14px;
+  gap: 12px;
+}
+
+.item-name {
+  flex: 1;
+  font-weight: 500;
+}
+
+.item-price {
+  color: #d81f2a;
+  font-weight: bold;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.item-desc {
+  font-size: 12px;
+  color: #948d82;
+  margin: 2px 0 6px 0;
+  font-style: italic;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+@media (min-width: 480px) {
+  .two-col {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+}
+
+.footer {
+  margin-top: 40px;
+  font-size: 12px;
+  color: #57534c;
+  text-align: center;
+  border-top: 1px solid #2b2a27;
+  padding-top: 16px;
+}
+
+.promo-item {
+  background: #161514;
+  padding: 10px 12px;
+  margin: 8px 0;
+  border-left: 3px solid #d81f2a;
+  font-size: 13px;
+  border-radius: 4px;
+}
+
+.promo-number {
+  color: #d81f2a;
+  font-weight: bold;
+  display: inline;
+}
+</style>
+</head>
+<body>
+
+<div class="menu-container">
+    
+    <!-- Encabezado / Logo -->
+    <div class="header">
+      <div class="logo-header">
+        <!-- IMPORTANTE: Reemplaza "brooklyn_pizza_logo.jpg" por la URL pública de tu imagen o súbela en la misma carpeta -->
+        <img src="brooklyn_pizza_logo.jpg" alt="Brooklyn Pizza"/>
+      </div>
+      <div class="contact-info">
+        <strong>Horno a leña</strong> • since 2021<br>
+        📍 Dolores Pereira de Rosell 1651 • 📞 2626 11 12 • 💬 096 151 708<br>
+        🕐 Lunes a Jueves: 20:00-03:00 • Viernes y Sábados: 20:00-04:00<br>
+        Instagram: <strong style="color: #f4f1ea;">@brooklyn_mvd</strong>
+      </div>
+    </div>
+
+    <!-- Pizzería y Pizzetas -->
+    <div class="section-title">Pizzería y Pizzetas</div>
+    <div class="two-col">
+      <div>
+        <div class="subsection-title">Pizza &amp; Muzzarella</div>
+        <div class="menu-item"><div class="item-name">Pizza (Base)</div><div class="item-price">$180</div></div>
+        <div class="menu-item"><div class="item-name">Pizza (con 1 gusto)</div><div class="item-price">$230</div></div>
+        <div class="menu-item"><div class="item-name">Pizza (con 2 gustos)</div><div class="item-price">$265</div></div>
+        <div class="menu-item"><div class="item-name">Muzzarella</div><div class="item-price">$275</div></div>
+        <div class="menu-item"><div class="item-name">Muzzarella (con 1 gusto)</div><div class="item-price">$325</div></div>
+        <div class="menu-item"><div class="item-name">Muzzarella (con 2 gustos)</div><div class="item-price">$360</div></div>
+      </div>
+      <div>
+        <div class="subsection-title">Fainá &amp; Figazza</div>
+        <div class="menu-item"><div class="item-name">Fainá</div><div class="item-price">$180</div></div>
+        <div class="menu-item"><div class="item-name">Fainá con muzzarella</div><div class="item-price">$255</div></div>
+        <div class="menu-item"><div class="item-name">Fainá Napolitano</div><div class="item-price">$275</div></div>
+        <div class="menu-item"><div class="item-name">Fainá con muzzarella y panceta</div><div class="item-price">$310</div></div>
+        <div class="menu-item"><div class="item-name">Fainá Brooklyn</div><div class="item-price">$330</div></div>
+        <div class="menu-item"><div class="item-name">Fainá NYC</div><div class="item-price">$330</div></div>
+      </div>
+    </div>
+
+    <div class="section-title">Metros &amp; Pizzetas 35cm</div>
+    <div class="menu-item"><div class="item-name">Metro de pizza</div><div class="item-price">$710</div></div>
+    <div class="menu-item"><div class="item-name">½ Metro de pizza</div><div class="item-price">$450</div></div>
+    <div class="menu-item"><div class="item-name">Metro de muzzarella</div><div class="item-price">$1080</div></div>
+    <div class="menu-item"><div class="item-name">½ Metro de muzzarella</div><div class="item-price">$650</div></div>
+
+    <!-- Línea Premium -->
+    <div class="section-title">Línea Premium (Pizzetas 35cm)</div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Brooklyn</div><div class="item-desc">Muzzarella, cheddar, crocante de panceta y 4 huevos fritos</div></div>
+      <div class="item-price">$705</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Calabresa</div><div class="item-desc">Muzzarella, danbo y discos de longaniza</div></div>
+      <div class="item-price">$705</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">NYC</div><div class="item-desc">Muzzarella, cheddar, cebolla caramelizada y crocante de panceta</div></div>
+      <div class="item-price">$705</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Oliva</div><div class="item-desc">Muzzarella, olivas negras, rúcula y lascas de parmesano</div></div>
+      <div class="item-price">$705</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">4 Quesos</div><div class="item-desc">Muzzarella, danbo, roquefort, parmesano</div></div>
+      <div class="item-price">$705</div>
+    </div>
+
+    <!-- Burgers XL -->
+    <div class="section-title">Burgers XL</div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Manhattan</div><div class="item-desc">Smash de carne, lechuga crisp, tomate, mayonesa, lomito, muzzarella, crispy bacon y huevo frito</div></div>
+      <div class="item-price">$570</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Cuarto de Libra</div><div class="item-desc">Smash de carne, doble cheddar y salsa cuarto</div></div>
+      <div class="item-price">$550</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">NYC</div><div class="item-desc">Smash de carne, cebolla caramelizada, queso emmental y panceta</div></div>
+      <div class="item-price">$570</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Blue Cheese</div><div class="item-desc">Smash de carne, tomate, queso emmental, queso azul y cebolla crispy</div></div>
+      <div class="item-price">$570</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Crispy Chicken</div><div class="item-desc">Medallón de pollo, lechuga crisp, tomate y mayonesa</div></div>
+      <div class="item-price">$520</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Brooklyn</div><div class="item-desc">Smash de carne, cebolla caramelizada, BBQ, crispy bacon y cheddar</div></div>
+      <div class="item-price">$570</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Doble Cuarto de Libra</div><div class="item-desc">Doble smash de carne, doble cheddar y salsa cuarto</div></div>
+      <div class="item-price">$660</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Las Vegas</div><div class="item-desc">Smash de carne, crispy bacon, aros de cebolla y crema champi</div></div>
+      <div class="item-price">$570</div>
+    </div>
+
+    <!-- Milanesas -->
+    <div class="section-title">Milanesas al Plato &amp; Pan</div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Milanesa al Plato</div><div class="item-desc">Sin guarnición</div></div>
+      <div class="item-price">$325 / Con guarnición</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Napolitana al Plato</div><div class="item-desc">Jamón, muzzarella, salsa napolitana, arvejas</div></div>
+      <div class="item-price">Para 1: $650 / Para 2: $1070</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Milanesa en 1 Pan</div><div class="item-desc">Lechuga, tomate, mayonesa y huevo duro.</div></div>
+      <div class="item-price">$365 / Con papas $450</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Milanesa en 2 Panes</div><div class="item-desc">Lechuga, tomate, mayonesa y huevo duro.</div></div>
+      <div class="item-price">$490 / Con papas $610</div>
+    </div>
+
+    <div class="section-title">Milanesas Premium ($655)</div>
+    <div class="menu-item"><div class="item-name">Manhattan</div><div class="item-price">$655</div></div>
+    <div class="menu-item"><div class="item-name">Brooklyn</div><div class="item-price">$655</div></div>
+    <div class="menu-item"><div class="item-name">Queens</div><div class="item-price">$655</div></div>
+    <div class="menu-item"><div class="item-name">NYC</div><div class="item-price">$655</div></div>
+    <div class="menu-item"><div class="item-name">Las Vegas</div><div class="item-price">$655</div></div>
+    <div class="menu-item"><div class="item-name">Canadiense</div><div class="item-price">$655</div></div>
+    <div class="menu-item"><div class="item-name">4 Quesos</div><div class="item-price">$655</div></div>
+    <div class="menu-item"><div class="item-name">Caprese</div><div class="item-price">$655</div></div>
+
+    <!-- Chivitos & Lehmeyun -->
+    <div class="section-title">Chivitos (Pan Artesanal)</div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Clásico</div><div class="item-desc">Lechuga crisp, tomate, mayonesa y huevo duro</div></div>
+      <div class="item-price">Al pan $510</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">NYC</div><div class="item-desc">Cebolla caramelizada, crispy bacon y cheddar</div></div>
+      <div class="item-price">Al pan $610</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Las Vegas</div><div class="item-desc">Crispy bacon, aros de cebolla y crema champi</div></div>
+      <div class="item-price">Al pan $610</div>
+    </div>
+    <div class="menu-item">
+      <div style="flex: 1;"><div class="item-name">Brooklyn</div><div class="item-desc">Mayonesa, cheddar, cebolla crispy y crispy bacon</div></div>
+      <div class="item-price">Al pan $610</div>
+    </div>
+
+    <div class="section-title">Lehmeyun</div>
+    <div class="menu-item"><div class="item-name">Clásico</div><div class="item-price">$155</div></div>
+    <div class="menu-item"><div class="item-name">Con Muzzarella</div><div class="item-price">$195</div></div>
+    <div class="menu-item"><div class="item-name">Manhattan</div><div class="item-price">$315</div></div>
+    <div class="menu-item"><div class="item-name">Queens</div><div class="item-price">$315</div></div>
+    <div class="menu-item"><div class="item-name">Brooklyn</div><div class="item-price">$260</div></div>
+    <div class="menu-item"><div class="item-name">NYC</div><div class="item-price">$260</div></div>
+    <div class="menu-item"><div class="item-name">Caprese</div><div class="item-price">$260</div></div>
+    <div class="menu-item"><div class="item-name">4 Quesos</div><div class="item-price">$260</div></div>
+    <div class="menu-item"><div class="item-name">Tana</div><div class="item-price">$260</div></div>
+    <div class="menu-item"><div class="item-name">Hawaiana</div><div class="item-price">$260</div></div>
+
+    <!-- Sándwiches Calientes & Promociones -->
+    <div class="section-title">Sándwiches Calientes</div>
+    <div class="menu-item"><div class="item-name">Caliente Clásico</div><div class="item-price">$335</div></div>
+    <div class="menu-item"><div class="item-name">Con Muzzarella</div><div class="item-price">$390</div></div>
+    <div class="menu-item"><div class="item-name">Napolitano</div><div class="item-price">$435</div></div>
+    <div class="menu-item"><div class="item-name">NYC</div><div class="item-price">$475</div></div>
+    <div class="menu-item"><div class="item-name">Caprese</div><div class="item-price">$475</div></div>
+    <div class="menu-item"><div class="item-name">Brooklyn</div><div class="item-price">$475</div></div>
+    <div class="menu-item"><div class="item-name">Brooklyn Retro</div><div class="item-price">$475</div></div>
+
+    <div class="section-title">Promociones Especiales</div>
+    <div class="promo-item"><span class="promo-number">Promo 1:</span> 3x2 Pizza ($360) / 3x2 Fainá ($360) / 3x2 Muzzarella ($550)</div>
+    <div class="promo-item"><span class="promo-number">Promo 2:</span> 10 Lehmeyun + 2 de regalo — $1550</div>
+    <div class="promo-item"><span class="promo-number">Promo 3:</span> 1 Muzzarella + Fainá + Refresco 500ml — $530</div>
+    <div class="promo-item"><span class="promo-number">Promo 4:</span> Calzone a elección + Refresco 1.5L — $925</div>
+    <div class="promo-item"><span class="promo-number">Promo 5:</span> Pizzeta premium a elección + Refresco 1.5L — $870</div>
+    <div class="promo-item"><span class="promo-number">Promo 6:</span> Tabla a elección + Refresco 1.5L — $970</div>
+    <div class="promo-item"><span class="promo-number">Promo 7:</span> 2 Burger Manhattan + Papas steakhouse + Refresco 1.5L — $1290</div>
+    <div class="promo-item"><span class="promo-number">Promo 8:</span> Burger Cuarto de Libra + Papas steakhouse + Refresco 500ml — $595</div>
+    <div class="promo-item"><span class="promo-number">Promo 9:</span> Milanesa en dos panes + Papas fritas + Refresco 1.5L — $760</div>
+
+    <!-- Bebidas & Postres -->
+    <div class="section-title">Bebidas</div>
+    <div class="two-col">
+      <div>
+        <div class="menu-item"><div class="item-name">Línea Pepsi (500ml)</div><div class="item-price">$120</div></div>
+        <div class="menu-item"><div class="item-name">Línea Pepsi (1.5L)</div><div class="item-price">$215</div></div>
+        <div class="menu-item"><div class="item-name">Patricia (473ml)</div><div class="item-price">$150</div></div>
+        <div class="menu-item"><div class="item-name">Zillertal (473ml)</div><div class="item-price">$160</div></div>
+        <div class="menu-item"><div class="item-name">Zillertal IPA (473ml)</div><div class="item-price">$165</div></div>
+      </div>
+      <div>
+        <div class="menu-item"><div class="item-name">Stella Artois (473ml)</div><div class="item-price">$165</div></div>
+        <div class="menu-item"><div class="item-name">Patricia (1L)</div><div class="item-price">$265</div></div>
+        <div class="menu-item"><div class="item-name">Zillertal (1L)</div><div class="item-price">$275</div></div>
+        <div class="menu-item"><div class="item-name">Zillertal IPA (1L)</div><div class="item-price">$285</div></div>
+        <div class="menu-item"><div class="item-name">Stella Artois (1L)</div><div class="item-price">$285</div></div>
+      </div>
+    </div>
+
+    <div class="section-title">Postres</div>
+    <div class="menu-item"><div class="item-name">Flán Casero</div><div class="item-price">$150</div></div>
+    <div class="menu-item"><div class="item-name">Flán con Dulce de Leche</div><div class="item-price">$195</div></div>
+    <div class="menu-item"><div class="item-name">Cake's Novarrito</div><div class="item-price">$195</div></div>
+    <div class="menu-item"><div class="item-name">Cake's Diamantita</div><div class="item-price">$195</div></div>
+    <div class="menu-item"><div class="item-name">Cake's Cheesecake de Frutos Rojos</div><div class="item-price">$195</div></div>
+
+    <div class="footer">
+      Brooklyn Pizza — Pizzería Premium • Horno a leña desde 2021
+    </div>
+
+</div>
+
+</body>
+</html>
